@@ -1,0 +1,10 @@
+{
+  "name": "act (Vue.js webpack template)",
+  "install": "export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm install 10 >/dev/null; export PATH=\"$(nvm which 10 | xargs dirname):$PATH\"; command -v yarn >/dev/null 2>&1 || npm install -g yarn@1.22.22; yarn install --frozen-lockfile",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; export PATH=\"$(nvm which 10 | xargs dirname):$PATH\"; yarn dev"
+    }
+  ]
+}
